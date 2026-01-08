@@ -1,24 +1,16 @@
-import logo from './logo.svg';
 import './App.css';
+import CheckBox03Con from './containers/CheckBox03Con';
+import Input01Con from './containers/Input01Con';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <CheckBox03Con />
+      <br></br>
+      <hr></hr>
+      <Input01Con />
+      
+    </>
   );
 }
 
